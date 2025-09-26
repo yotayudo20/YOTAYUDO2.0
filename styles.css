@@ -1,0 +1,277 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Mountains+of+christmas:wght@400;700&display=swap');
+
+/* Fondo animado */
+body {
+  font-family: 'mountains of christmas', cursive;
+  background: linear-gradient(120deg, #d53369, #daae51);
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  background: url('snoww.gif') no-repeat center/cover;
+  animation: fadeGIF 5s ease-in-out infinite;
+  /*animation: rotateBackground 1ms infinite linear;*/
+  filter: /*blur(5px)*/ brightness(0.7);
+  z-index: -1;
+}
+
+@keyframes fadeGIF {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+
+/* Hoja central */
+.content-box {
+  width: 100%;
+  width: 1000px;
+  height: 800px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 5s ease-in-out;
+  margin: 15px 0;  
+
+}
+
+/* Hoja de la cuenta regresiva */
+.content-box2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 3s ease-in-out;
+  margin: 15px 0;  
+}
+
+/* Hoja de la cuenta regresiva año nuevo */
+.content-box3 {
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 3s ease-in-out;
+  margin: 15px 0;  
+}
+
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilos de texto */
+h1 {
+  font-size: 8em;
+  color: #d53369;
+  margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 1.6em;
+    color: #000000;
+    margin-bottom: 15px;
+  }
+  h2.0 {
+    font-size: 1.4em;
+    color: #000000;
+    margin-bottom: 15px;
+  }
+  h3 {
+    font-size: 2em;
+    color: #d53369;
+    margin-bottom: 15px;
+  }
+  h4 {
+    font-size: 1em;
+    color: #000000;
+    margin-bottom: 15px;
+  }
+  h5 {
+    font-size: 4em;
+    color: #d53369;
+    margin-bottom: 15px;
+  }
+  h6 {
+    font-size: 1.6em;
+    color: #000000;
+    margin-bottom: 15px;
+  }
+p {
+  font-size: 1.1em;
+  font-family: 'kristen itc';
+  color: #444;
+  margin-bottom: 20px;
+}
+
+
+  
+
+/* Botón */
+button {
+  padding: 15px 25px;
+  background: #d53369;
+  font-family: 'kristen itc';
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 2em;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #fa7ec4;
+}
+
+img {
+    max-width: 65%;
+    height: auto;
+    /* border-radius: 1px;  Bordes redondeados */
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra elegante */
+  }
+  
+
+audio {
+    display: none;
+    
+}
+.snowflake {
+    position: fixed;
+    top: 0;
+    font-size: 24px;
+    animation: caer 5s linear infinite;
+}
+body {
+    cursor:url('C:\Users\hugoc\iCloudDrive\yoteayudo! 2.0.png');
+}
+
+
+/* Cursor personalizado con una imagen */
+.custom-cursor {
+    width: 50px; /* Ajusta el tamaño de la imagen */
+    height: 50px;
+    background: url('cursoor.png') no-repeat center center;
+    background-size: contain; /* Ajusta la imagen dentro del cursor */
+    position: absolute;
+    pointer-events: none;
+    z-index: 2000;
+    transform: translate(-50%, -50%); /* Centra la imagen respecto al puntero */
+  }
+
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+a {
+    text-decoration: none;
+    color: #fff; /* Texto blanco */
+    font-size: 6em;
+    background-color: #d53369; /* Fondo rojo navideño */
+    padding: 60px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 10px 0;
+    font-weight: bold;
+    transition: background-color 0.1s ease;
+  }
+  
+  a:hover {
+    background-color: #4bcd70 }
+
+    B {
+        text-decoration: none;
+        color: #fff; /* Texto blanco */
+        font-size: 6em;
+        background-color: #d53369; /* Fondo rojo navideño */
+        padding: 60px 20px;
+        border-radius: 10px;
+        display: inline-block;
+        margin: 10px 0;
+        font-weight: bold;
+        transition: background-color 0.1s ease;
+      }
+      
+      B:hover {
+        background-color: #4279b0 }
+
+
+
+        
+     /* Estilo general para pantallas grandes (computadoras) */
+body {
+  font-size: 16px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* Para tablets (pantallas medianas) */
+@media (max-width: 768px) {
+  body {
+      font-size: 14px;
+      padding: 10px;
+  }
+  .menu {
+      display: block;
+  }
+}
+
+/* Para celulares (pantallas pequeñas) */
+@media (max-width: 480px) {
+  body {
+      font-size: 12px;
+      padding: 5px;
+  }
+  .menu {
+      display: none;
+  }
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image {
+  width: 100%; /* Se adapta al ancho del contenedor */
+  height: auto; /* Mantiene la proporción */
+}
+
+
+

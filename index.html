@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yo Te Ayudo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <div class="recuadro-cuenta regresiva">
+    <div class="content-box2">
+      <h6>🎄 ¡Cuenta regresiva para Navidad! 🎄</h6>
+      <div id="countdown"></div>
+      
+      <script>
+        function actualizarCuenta() {
+          let ahora = new Date(); 
+          let anio = ahora.getFullYear();
+          let navidad = new Date(2025, 11, 25, 0, 0, 0); // 25 de diciembre local
+      
+          if (ahora > navidad) {
+            navidad = new Date(2025 + 1, 11, 25, 0, 0, 0);
+          }
+      
+          let diferencia = navidad - ahora;
+      
+          let dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+          let horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+          let minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+          let segundos = Math.floor((diferencia / 1000) % 60);
+      
+          document.getElementById("countdown").innerHTML =
+            `${dias} días ${horas}h ${minutos}m ${segundos}s`;
+        }
+      
+        setInterval(actualizarCuenta, 1000);
+      </script>
+       </div>
+    
+  </div>
+  
+  <div class="background"></div>
+  <div class="content-box">
+    <h1>¡Yo Te Ayudo!</h1>
+    <h2>-NEGOCIO EXCLUSIVO DE TEMPORADA NAVIDEÑA-</h2>
+      <p>¿Luces, regalos, o cena planear?
+¿No sabes dónde o ya no puedes más?</p>
+<p>Escucha con atención, ¡YO TE AYUDO!
+un negocio especial para esta ocasión.</p> <p>Con júbilo y encanto, listos para actuar,
+  haremos que tu Navidad comience a brillar.</p>
+<p>Exclusivo para esta época especial,
+con alegría y espíritu navideño sin igual.</p>
+<p>Desde adornos, regalos, hasta el árbol más bello,</p>
+<p>¡YO TE AYUDO! y tu hogar estará listo para un destello.</p>
+<button onclick="location.href='paketes.html'">¡Paketes!</button>
+<p></p>
+<button onclick="location.href='contact.html'">¡Haz sonar las campanas!</button>
+   
+
+    <div class="recuadro-cuenta regresiva">
+    <div class="content-box3">
+      <h6>CHEKA </h6>
+      <button onclick="window.location.href='reloj.html'">🌍 Ver Año Nuevo en el mundo</button>
+      <div id="countdown"></div>
+    </div>
+
+    <p></p>
+    <h2.0>Osea que si quieres decorar tu casa, ir a hacer compras navideñas o envolver regalos y te da flojera, te cansas o quieres que alguien lo haga por tí pues...  ¡ YO TE AYUDO! 😉</h2.0>
+  </div> 
+
+  
+  <audio autoplay loop="display: none;">
+    <source src="musica-navidenaa.mpeg" type="audio/mpeg">
+    Tu navegador no soporta música.
+</audio>
+
+ <!-- Imagen del cursor -->
+ <div class="custom-cursor"></div>
+
+ <script src="script.js"></script>
+
+</body>
+</html>

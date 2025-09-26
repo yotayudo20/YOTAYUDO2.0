@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🎆 Cuenta regresiva Año Nuevo</title>
+  <link rel="stylesheet" href="stylesrelojs.css">
+</head>
+<body>
+
+  <div class="recuadro-relojs">
+    <div class="content-box">
+      <h6>🎆 ¡Cuenta regresiva para Año Nuevo en el mundo! 🎆</h6>
+      <div id="countdown"></div>
+</script>
+</div>
+
+  <div class="recuadro-relojs">
+    <div class="content-box3">
+  
+  <div id="clocks"></div>
+
+  <script>
+    const ciudades = [
+      { nombre: "Ciudad de México", zona: "America/Mexico_City" },
+      { nombre: "Tijuana (Norte de México)", zona: "America/Tijuana" },
+      { nombre: "Seúl (Corea del Sur)", zona: "Asia/Seoul" },
+      { nombre: "Londres (UK)", zona: "Europe/London" },
+      { nombre: "Bangkok (Tailandia)", zona: "Asia/Bangkok" },
+      { nombre: "Antananarivo (Madagascar)", zona: "Indian/Antananarivo" }
+    ];
+
+    function actualizarRelojes() {
+      const contenedor = document.getElementById("clocks");
+      contenedor.innerHTML = "";
+
+      ciudades.forEach(ciudad => {
+        const ahora = new Date();
+        const opciones = { 
+          timeZone: ciudad.zona,
+          hour: "2-digit", 
+          minute: "2-digit", 
+          second: "2-digit" 
+        };
+        const horaLocal = ahora.toLocaleTimeString("es-MX", opciones);
+
+        // Próximo Año Nuevo
+        let anio = ahora.toLocaleDateString("es-MX", { timeZone: ciudad.zona, year: "numeric" });
+        anio = parseInt(anio);
+        const proximoAnoNuevo = new Date(Date.UTC(anio + 1, 0, 1, 0, 0, 0));
+        const diferencia = proximoAnoNuevo - ahora;
+
+        let dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+        let horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+        let minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+        let segundos = Math.floor((diferencia / 1000) % 60);
+
+        const div = document.createElement("div");
+        div.className = "city";
+        div.innerHTML = `
+          <h2>${ciudad.nombre}</h2>
+          <div class="time"> Hora actual: ${horaLocal}</div>
+          <div class="countdown">Falta: ${dias}d ${horas}h ${minutos}m</div>
+        `;
+        contenedor.appendChild(div);
+      });
+    }
+
+    setInterval(actualizarRelojes, 1000);
+    actualizarRelojes();
+  </script>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
